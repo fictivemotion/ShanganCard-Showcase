@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闪念上岸 · 行测与申论学习工具</title>
+<link rel="icon" href="images/fox.png">
+<meta name="description" content="用一张思维画布整理知识，用闪卡安排间隔复习，在电子题本上手写答题。查看闪念上岸七支实际演示及工程案例。">
+<meta property="og:title" content="闪念上岸 · 多端学习工具">
+<meta property="og:image" content="https://fictivemotion.github.io/ShanganCard-Showcase/images/0.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fictivemotion.github.io/ShanganCard-Showcase/">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#0b0c10;color:#f6f7f9;font-family:"HarmonyOS Sans SC","Microsoft YaHei",sans-serif}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 8% 0%,#222b3d77,transparent 45%)}main{max-width:1620px;padding:0 5vw 50px;margin:auto}
+header,section,button,.tools,.meta,.brand,.steps{display:flex;align-items:center}
+header{min-height:100px;justify-content:space-between} .brand{font-size:21px;letter-spacing:.05em;gap:10px;font-weight:650}.brand img{width:43px;height:43px;object-fit:contain}
+.brand small{font-size:15px;color:#b1b6c3;letter-spacing:.04em;font-weight:400;padding-left:14px;margin-left:6px;border-left:1px solid #ffffff26}
+button,a{font:inherit;cursor:pointer;background:none;padding:0;color:inherit;border:0;text-decoration:none;transition:background .24s ease,color .24s ease} button:focus-visible,a:focus-visible{outline:2px solid #a3c8ff;outline-offset:3px}
+.tools{gap:10px}.tools a,.tools button{font-size:14px;padding:10px 17px;border:1px solid #ffffff1f;border-radius:32px}.tools a:hover,.tools button:hover,.steps button:hover{background:#ffffff1e}#get{color:#0a0c11;background:#eef3ff}
+section{align-items:flex-start;gap:30px}article{flex:1;min-width:0}
+video{width:100%;display:block;aspect-ratio:16/9;border-radius:20px;background:#030407;box-shadow:0 12px 60px #0005}
+.meta{justify-content:space-between;gap:14px;margin-top:24px;flex-wrap:wrap}
+h1{font-size:clamp(24px,2vw,35px);font-weight:600;margin:0;letter-spacing:.02em}.meta span,footer{font-size:14px;color:#9da4b5}
+nav{width:clamp(290px,23vw,365px);display:grid;gap:5px}nav button{padding:10px;gap:15px;width:100%;text-align:left;border-radius:15px;}nav button[aria-current=true]{background:#ffffff14}nav button:hover{background:#ffffff0d}nav button img{width:35%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;box-shadow:0 0 0 1px #ffffff20;background:#04050a}nav button:last-child img{object-fit:contain}nav b{font-size:15px;font-weight:500}nav span{display:block;font-size:13px;color:#a6afbf;margin-top:5px;font-variant-numeric:tabular-nums}nav button[aria-current=true] span{color:#a1c8ff}
+.steps{gap:8px;flex-wrap:wrap;margin-top:21px}.steps button{font-size:14px;background:#ffffff09;border:1px solid #ffffff0b;padding:9px 14px;gap:9px;color:#c4cad5;border-radius:20px}.steps button[aria-current=true]{background:#c7deff1a;color:#b9d9ff;border-color:#94c4fb42}time{font:12px system-ui;font-variant-numeric:tabular-nums;color:#a1acc0}footer{padding:25px 2px;line-height:1.75;font-size:13px}
+@media(max-width:980px){section{display:block}header{min-height:80px}nav{width:100%;grid-template-columns:repeat(2,1fr);margin-top:20px}main{padding:0 3.6vw 20px}.meta{margin-top:18px}.steps{margin-top:14px}nav button img{width:38%}}
+@media(max-width:640px){.brand{font-size:17px;gap:5px}.brand img{width:33px}header{min-height:71px}.brand small,.meta span{display:none}.tools{gap:6px}.tools a,.tools button{padding:8px 12px;font-size:12px}video{border-radius:12px}.steps button{font-size:12px;padding:7px 10px}.steps{gap:6px}nav{grid-template-columns:1fr;gap:2px}nav button img{width:31%}nav button{gap:16px;padding:9px}footer{font-size:12px}video.portrait{aspect-ratio:9/16;max-height:69vh}}
+
+header{min-height:88px}.intro{padding:5px 0 25px;line-height:1.65;color:#c4cee0;font-size:clamp(15px,1.35vw,20px);margin:0}.brand small{font-weight:500}
+.stage{position:relative}.stage button{position:absolute;inset:0;width:100%;justify-content:center;z-index:1}.stage button[hidden],#error[hidden]{display:none}.stage button span{display:flex;padding:0 0 0 5px;width:75px;height:75px;border-radius:50%;backdrop-filter:blur(16px);align-items:center;justify-content:center;background:#171b29ad;color:white;border:1px solid #ffffff66;box-shadow:0 8px 40px #0a153636,inset 0 2px 8px #fff2;transition:transform .4s cubic-bezier(.2,1,.28,1)}.stage button:hover span{transform:scale(1.06)}
+#error{padding:12px 0;color:#ffd2ad}#error a,.meta a,footer a,.more a{color:#bed8ff;text-decoration:underline;text-underline-offset:4px}
+.more{margin-top:32px;border-top:1px solid #ffffff21;padding:30px 0 8px}
+.more h2{font-size:clamp(23px,2vw,28px);letter-spacing:.02em;margin:0 0 25px}.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw}.more h3{margin:0;font-size:18px;font-weight:550}
+.more p{font-size:15px;color:#c4c9d5;line-height:1.85;margin:11px 0 17px}
+.more>p{margin:18px 0 0;font-size:14px}footer{padding-top:14px}.tools .repo{border:none;color:#bbc7de}
+@media(max-width:920px){.columns{grid-template-columns:1fr;gap:12px}.more h2{margin-bottom:20px}.more p{margin:5px 0 12px}.brand small{display:none}}
+@media(max-width:640px){header{min-height:66px}.intro{font-size:14px;margin:2px 0 16px;padding:0}.tools .repo{display:none}.stage button span{width:56px;height:56px}.meta{gap:8px}.meta span{display:block;font-size:12px}main{padding:0 4.5vw 16px}video.portrait{aspect-ratio:16/9;max-height:none}video.portrait.live{aspect-ratio:9/16;max-height:73vh}.stage button{border-radius:15px}}
+@media(max-width:360px){.tools a{padding:8px 9px}.brand img{width:28px}}
+</style></head>
+<body><main>
+<header><a class="brand" href="./"><img src="images/fox.png" alt="">闪念上岸<small>Web & Android</small></a>
+<div class="tools"><a class="repo" href="https://github.com/fictivemotion/ShanganCard-Showcase">GitHub ↗</a><a href="https://github.com/fictivemotion/ShanganCard-Showcase/releases/tag/v2.15.77">下载 APK</a><a id="get" href="https://shangancard.me/">体验网页版 ↗</a></div></header>
+<p class="intro">一套面向行测与申论的学习工具。用画布整理知识，用闪卡复习，在电子题本上手写答题。</p>
+<section><article><div class="stage"><video playsinline preload="none" poster="images/0.jpg" aria-label="产品演示"></video>
+<button id="play" type="button" aria-label="播放演示"><span><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5 Q6 1 10 3 L28 14 Q31 16 28 18 L10 29 Q6 31 6 27Z" fill="currentColor"/></svg></span></button></div>
+<p id="error" hidden>当前网络无法播放视频。<a href="https://github.com/fictivemotion/ShanganCard-Showcase/releases/tag/v2.15.77">下载离线影集</a></p>
+<div class="meta"><h1>闪念上岸 · 主宣传片</h1><span><a id="download" download>下载本片</a>　·　<a href="https://github.com/fictivemotion/ShanganCard-Showcase/releases/download/v2.15.77/ShanganCard-Films-2.15.77.zip">下载高清合集</a></span></div><div class="steps" aria-label="选择演示章节"></div></article><nav aria-label="影片"></nav></section>
+<div class="more" id="engineering">
+<h2>三个工程问题</h2>
+<div class="columns">
+<div><h3>连续拖动，怎么避免旧回执覆盖新草稿？</h3><p>画布保存时给每次写入分配独立标识。上一笔保存成功后，只更新同一轮编辑的基准版本。跨设备冲突发生时，保留完整本机草稿。</p></div>
+<div><h3>网络慢，能先看答案再保存吗？</h3><p>已有标准答案的题目在本地即时判分，后台按题记录写入状态。下一题可以继续作答，结束本轮前再核对未完成的记录。</p></div>
+<div><h3>同一张卡属于多个标签，会重复播吗？</h3><p>生成播客前，按卡片标识去重并保留原有顺序。长材料按内容拆成多集，双人电台再按角色切分语音片段。</p></div>
+</div><p><a href="https://github.com/fictivemotion/ShanganCard-Showcase/blob/main/docs/engineering.md">查看架构与测试案例 ↗</a>　 · 　<a href="https://github.com/fictivemotion/ShanganCard-Showcase">GitHub 项目页 ↗</a></p>
+</div>
+<footer>闪念上岸 2.15.77　·　演示使用本地样例数据。AI 镜头展示选材与提问，停在发送前。画布多卡汇总由应用在本地完成。</footer>
+</main>
+<script src="films.js"></script></body></html>
