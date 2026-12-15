@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>闪念上岸 · 行测与申论学习工具</title>
+<title>闪念上岸 · 让知识跟着人的理解生长</title>
 <link rel="icon" href="images/fox.png">
-<meta name="description" content="用一张思维画布整理知识，用闪卡安排间隔复习，在电子题本上手写答题。查看闪念上岸七支实际演示及工程案例。">
-<meta property="og:title" content="闪念上岸 · 多端学习工具">
+<meta name="description" content="胡鲜独立设计与开发的跨端学习应用。用知识卡片连接练习、AI 解惑和主动回忆，让下一次复习跟上个人的学习节奏。">
+<meta property="og:title" content="闪念上岸 · AI 辅助学习与复习">
 <meta property="og:image" content="https://fictivemotion.github.io/ShanganCard-Showcase/images/0.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fictivemotion.github.io/ShanganCard-Showcase/">
@@ -23,32 +23,96 @@ nav{width:clamp(290px,23vw,365px);display:grid;gap:5px}nav button{padding:10px;g
 @media(max-width:980px){section{display:block}header{min-height:80px}nav{width:100%;grid-template-columns:repeat(2,1fr);margin-top:20px}main{padding:0 3.6vw 20px}.meta{margin-top:18px}.steps{margin-top:14px}nav button img{width:38%}}
 @media(max-width:640px){.brand{font-size:17px;gap:5px}.brand img{width:33px}header{min-height:71px}.brand small,.meta span{display:none}.tools{gap:6px}.tools a,.tools button{padding:8px 12px;font-size:12px}video{border-radius:12px}.steps button{font-size:12px;padding:7px 10px}.steps{gap:6px}nav{grid-template-columns:1fr;gap:2px}nav button img{width:31%}nav button{gap:16px;padding:9px}footer{font-size:12px}video.portrait{aspect-ratio:9/16;max-height:69vh}}
 
-header{min-height:88px}.intro{padding:5px 0 25px;line-height:1.65;color:#c4cee0;font-size:clamp(15px,1.35vw,20px);margin:0}.brand small{font-weight:500}
+header{min-height:88px}.brand small{font-weight:500}
 .stage{position:relative}.stage button{position:absolute;inset:0;width:100%;justify-content:center;z-index:1}.stage button[hidden],#error[hidden]{display:none}.stage button span{display:flex;padding:0 0 0 5px;width:75px;height:75px;border-radius:50%;backdrop-filter:blur(16px);align-items:center;justify-content:center;background:#171b29ad;color:white;border:1px solid #ffffff66;box-shadow:0 8px 40px #0a153636,inset 0 2px 8px #fff2;transition:transform .4s cubic-bezier(.2,1,.28,1)}.stage button:hover span{transform:scale(1.06)}
 #error{padding:12px 0;color:#ffd2ad}#error a,.meta a,footer a,.more a{color:#bed8ff;text-decoration:underline;text-underline-offset:4px}
 .more{margin-top:32px;border-top:1px solid #ffffff21;padding:30px 0 8px}
-.more h2{font-size:clamp(23px,2vw,28px);letter-spacing:.02em;margin:0 0 25px}.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw}.more h3{margin:0;font-size:18px;font-weight:550}
+.more h2{font-size:clamp(23px,2vw,28px);letter-spacing:.02em;margin:0 0 25px}
 .more p{font-size:15px;color:#c4c9d5;line-height:1.85;margin:11px 0 17px}
 .more>p{margin:18px 0 0;font-size:14px}footer{padding-top:14px}.tools .repo{border:none;color:#bbc7de}
-@media(max-width:920px){.columns{grid-template-columns:1fr;gap:12px}.more h2{margin-bottom:20px}.more p{margin:5px 0 12px}.brand small{display:none}}
-@media(max-width:640px){header{min-height:66px}.intro{font-size:14px;margin:2px 0 16px;padding:0}.tools .repo{display:none}.stage button span{width:56px;height:56px}.meta{gap:8px}.meta span{display:block;font-size:12px}main{padding:0 4.5vw 16px}video.portrait{aspect-ratio:16/9;max-height:none}video.portrait.live{aspect-ratio:9/16;max-height:73vh}.stage button{border-radius:15px}}
+@media(max-width:920px){.more h2{margin-bottom:20px}.more p{margin:5px 0 12px}.brand small{display:none}}
+@media(max-width:640px){header{min-height:66px}.tools .repo{display:none}.stage button span{width:56px;height:56px}.meta{gap:8px}.meta span{display:block;font-size:12px}main{padding:0 4.5vw 16px}video.portrait{aspect-ratio:16/9;max-height:none}video.portrait.live{aspect-ratio:9/16;max-height:73vh}.stage button{border-radius:15px}}
 @media(max-width:360px){.tools a{padding:8px 9px}.brand img{width:28px}}
+.lead,.chapter{display:grid;align-items:center;grid-template-columns:40fr 55fr;column-gap:5%;border-top:1px solid #ffffff24}
+.lead{padding:clamp(24px,3vw,48px) 0}
+.lead p,.copy p{margin:0;color:#c5cede;font-size:clamp(15px,1.17vw,18px);line-height:1.85;text-wrap:pretty}
+.lead strong,.copy h2{display:block;font-weight:640;letter-spacing:-.03em;margin:0;text-wrap:balance}
+.lead strong{font-size:clamp(26px,3.08vw,49px);line-height:1.28}
+.lead div p,.copy .eyebrow{font-size:clamp(12px,1vw,14px);font-weight:550;letter-spacing:.07em;color:#a6caff;margin:0 0 .9em}
+.story{margin-top:clamp(36px,5vw,77px)}
+.chapter{padding:clamp(38px,5.2vw,86px) 0}
+.copy h2{font-size:clamp(24px,2.1vw,34px);line-height:1.42}
+.copy p{margin-top:1em}
+.copy a{display:inline-block;line-height:1.7;margin:1.4em 1.4em 0 0;font-size:14px;color:#bad6ff}
+.copy a:hover{color:white;text-decoration:underline;text-underline-offset:.35em}
+.sample{display:block;border-radius:18px}
+.sample img{display:block;width:100%;height:auto;border-radius:inherit}
+.reverse{grid-template-columns:55fr 40fr}
+.reverse .sample{grid-area:1/1}
+.reverse .copy{grid-area:1/2}
+.phones{display:flex;justify-content:center;align-items:center;gap:5%;background:radial-gradient(ellipse at 10% 90%,#fff1d8 0,transparent 50%),linear-gradient(130deg,#d6ddfd,#e5e4f6 47%,#ddedff);padding:5% 0}
+.phones img{width:34%;border-radius:clamp(14px,1.7vw,26px);box-shadow:0 15px 38px #27355826,0 1px 2px #343f561c}
+#engineering{margin-top:0;padding-top:32px}
+#engineering h2{margin-bottom:12px;font-size:22px}
+#engineering p{margin:8px 0;max-width:80ch;font-size:15px}
+@media(max-width:980px){.lead,.chapter{display:flex;flex-direction:column;align-items:stretch;gap:20px}.lead{gap:10px}.lead strong{font-size:clamp(24px,5vw,36px)}.lead div p{margin-bottom:6px}.lead p,.copy p{font-size:15px}.phones img{width:35%}.copy a{margin-top:1em}.chapter{padding:32px 0}.copy h2{font-size:24px}.sample{border-radius:12px}}
+@media(max-width:540px){.lead p,.copy p,#engineering p{font-size:14px}.copy a{font-size:13px}.phones img{width:40%}.copy h2{font-size:22px}.lead{padding:20px 0}.lead div p,.copy .eyebrow{font-size:12px}.lead strong{font-size:clamp(23px,6.25vw,31px)}}
 </style></head>
 <body><main>
 <header><a class="brand" href="./"><img src="images/fox.png" alt="">闪念上岸<small>Web & Android</small></a>
 <div class="tools"><a class="repo" href="https://github.com/fictivemotion/ShanganCard-Showcase">GitHub ↗</a><a href="https://github.com/fictivemotion/ShanganCard-Showcase/releases/tag/v2.15.77">下载 APK</a><a id="get" href="https://shangancard.me/">体验网页版 ↗</a></div></header>
-<p class="intro">一套面向行测与申论的学习工具。用画布整理知识，用闪卡复习，在电子题本上手写答题。</p>
+<div class="lead">
+  <div><p>胡鲜　 /　 个人项目　 /　 产品设计与开发</p>
+  <strong>让知识跟着人的理解生长</strong></div>
+  <p>备考时，我发现题库记住了成绩，笔记留住了知识，却很难据此决定明天该学什么。于是我把知识卡片做成贯穿学习过程的基本单元，让练习、AI 解惑和复习共享同一份积累。</p>
+</div>
 <section><article><div class="stage"><video playsinline preload="none" poster="images/0.jpg" aria-label="产品演示"></video>
 <button id="play" type="button" aria-label="播放演示"><span><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5 Q6 1 10 3 L28 14 Q31 16 28 18 L10 29 Q6 31 6 27Z" fill="currentColor"/></svg></span></button></div>
 <p id="error" hidden>当前网络无法播放视频。<a href="https://github.com/fictivemotion/ShanganCard-Showcase/releases/tag/v2.15.77">下载离线影集</a></p>
 <div class="meta"><h1>闪念上岸 · 主宣传片</h1><span><a id="download" download>下载本片</a>　·　<a href="https://github.com/fictivemotion/ShanganCard-Showcase/releases/download/v2.15.77/ShanganCard-Films-2.15.77.zip">下载高清合集</a></span></div><div class="steps" aria-label="选择演示章节"></div></article><nav aria-label="影片"></nav></section>
+<div class="story" id="design">
+  <div class="chapter">
+    <div class="copy">
+      <p class="eyebrow">01　 /　 产品架构</p>
+      <h2>一道错题能留下什么？</h2>
+      <p>同一个概念会出现在不同题型里。只按试卷收集错题，很难看出它们之间的联系。我把错因、考点和自己的理解放在可关联的卡片上，让学习者能沿着知识关系回看问题。</p>
+      <p>画布用分支和连线展开知识全貌。转入练习，相关卡片又能变成一道需要独立回忆的问题。同一份笔记，既能梳理思路，也能检验理解。</p>
+      <a href="?film=1">看思维画布实录 ↗</a>
+    </div>
+    <a class="sample" href="?film=1" aria-label="观看思维画布的分支与卡片关联">
+      <img loading="lazy" width="1920" height="1200" src="images/canvas.jpg" alt="资料分析画布把考点组织成彩色分支，每个分支连接多张个人知识卡片">
+    </a>
+  </div>
+  <div class="chapter reverse" id="ai">
+    <div class="copy">
+      <p class="eyebrow">02　 /　 AI 与个人知识</p>
+      <h2>让 AI 从我已经知道的地方讲起</h2>
+      <p>学习者可以选择这次提问要用的知识范围。AI 结合相关卡片与笔记解释疑问，引用能回到原文。题目和自己的思考放在一起，才容易发现究竟是哪一步没想通。</p>
+      <p>我也希望这些积累能适应不同的学习场景。坐在桌前可以对照材料追问，通勤时则可以按章节选材，把笔记改编成双人讲解播客。</p>
+      <a href="?film=5">看 AI 解惑实录 ↗</a><a href="?film=0&amp;t=61">看播客选材 ↗</a>
+    </div>
+    <a class="sample phones" href="?film=5" aria-label="观看 AI 解惑和个人知识库选择">
+      <img loading="lazy" width="407" height="885" src="images/ask.jpg" alt="AI 解惑界面，提供拆解考点、举例与整理复习要点等提问方式">
+      <img loading="lazy" width="407" height="885" src="images/scope.jpg" alt="用户可以选择要参考的个人知识模块，也可以不使用知识库">
+    </a>
+  </div>
+  <div class="chapter" id="rhythm">
+    <div class="copy">
+      <p class="eyebrow">03　 /　 记忆与交互</p>
+      <h2>把独立思考的时间留给自己</h2>
+      <p>我把 AI 讲解和主动回忆安排在不同的时刻。遇到疑问时可以追问，复习时先隐藏关键步骤，让人独立推导，再翻卡核对。FSRS 根据记忆反馈安排下次复习，练习数据帮助人决定接下来把时间用在哪里。</p>
+      <p>从整理到作答，界面也逐渐安静下来。柔和的渐变和半透明工具栏围绕纸面展开，手写时留出充足的空白，翻卡时让注意力停在眼前的问题上。</p>
+      <a href="?film=2">看闪卡复习 ↗</a><a href="?film=4">看手写练习 ↗</a><a href="?film=3">看复盘 ↗</a>
+    </div>
+    <a class="sample" href="?film=2" aria-label="观看遮挡、回忆和翻卡复习">
+      <img loading="lazy" width="1600" height="1000" src="images/recall.png" alt="复习界面保留问题与思路，遮住关键步骤供学习者独立作答">
+    </a>
+  </div>
+</div>
 <div class="more" id="engineering">
-<h2>三个工程问题</h2>
-<div class="columns">
-<div><h3>连续拖动，怎么避免旧回执覆盖新草稿？</h3><p>画布保存时给每次写入分配独立标识。上一笔保存成功后，只更新同一轮编辑的基准版本。跨设备冲突发生时，保留完整本机草稿。</p></div>
-<div><h3>网络慢，能先看答案再保存吗？</h3><p>已有标准答案的题目在本地即时判分，后台按题记录写入状态。下一题可以继续作答，结束本轮前再核对未完成的记录。</p></div>
-<div><h3>同一张卡属于多个标签，会重复播吗？</h3><p>生成播客前，按卡片标识去重并保留原有顺序。长材料按内容拆成多集，双人电台再按角色切分语音片段。</p></div>
-</div><p><a href="https://github.com/fictivemotion/ShanganCard-Showcase/blob/main/docs/engineering.md">查看架构与测试案例 ↗</a>　 · 　<a href="https://github.com/fictivemotion/ShanganCard-Showcase">GitHub 项目页 ↗</a></p>
+  <h2>从设计到跨端应用</h2>
+  <p>我用 React 和 TypeScript 构建学习界面，通过 Capacitor 交付 Android 应用。产品使用本地存储与跨端同步，让桌前整理的知识能在手机上接着复习。</p>
+  <p><a href="https://github.com/fictivemotion/ShanganCard-Showcase/blob/main/docs/engineering.md">阅读工程取舍 ↗</a>　 · 　<a href="https://github.com/fictivemotion/ShanganCard-Showcase">GitHub 项目页 ↗</a>　 · 　<a href="https://fictivemotion.github.io/AI-Product-Portfolio/#shangan">三款产品作品集 ↗</a></p>
 </div>
 <footer>闪念上岸 2.15.77　·　演示使用本地样例数据。AI 镜头展示选材与提问，停在发送前。画布多卡汇总由应用在本地完成。</footer>
 </main>

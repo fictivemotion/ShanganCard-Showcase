@@ -1,14 +1,34 @@
 # 闪念上岸 · ShanganCard
 
-一款面向行测与申论的跨端学习工具。把做题时遇到的疑问留成卡片，在画布中整理思路，再用间隔复习和专项练习检验自己是否真正掌握。
+**让知识跟着人的理解生长。** 这是我为自己备考行测与申论设计的 AI 辅助学习应用，支持 Web 与 Android。
+
+备考时，我常常在看解析时觉得很熟悉，独立作答又会卡住。题库留下了成绩，笔记留下了知识，可明天该复习什么，还得重新判断。于是我选择知识卡片作为基本单元，让每次练习、提问和复习都能用上之前的积累。
 
 **[▶ 观看 84 秒产品演示](https://fictivemotion.github.io/ShanganCard-Showcase/)**　·　[体验网页版](https://shangancard.me/)　·　[下载 Android 版](https://github.com/fictivemotion/ShanganCard-Showcase/releases/tag/v2.15.77)　·　[阅读工程案例](docs/engineering.md)
 
 [![闪念上岸首页与模块表现，点击观看主片](images/0.jpg)](https://fictivemotion.github.io/ShanganCard-Showcase/)
 
-## 一个考点，怎样从做错到记住？
+<a id="一个考点怎样从做错到记住"></a>
 
-连续两年分别增长 20% 和 10%，为什么累计增长是 32%？先独立作答，再翻开卡片核对。把容易漏掉的交叉项连接到“增长率”分支，下次复习时，隐去关键步骤，重新算一次。
+## 用一张卡片连接理解和练习
+
+错题按试卷归档，知识却跨越题型。我把容易反复出错的思路、知识点和个人笔记做成可关联的卡片，在画布上用分支与连线组织它们。整理时可以看到整组概念之间的关系，复习时又可以单独拿出一张卡片，检验自己能否独立回忆。
+
+[![思维画布在浅色背景上显示多组知识分支、连线和卡片](images/canvas.jpg)](https://fictivemotion.github.io/ShanganCard-Showcase/?film=1)
+
+## 让 AI 从我已经知道的地方讲起
+
+遇到疑问时，学习者可以选择允许 AI 参考的知识范围。AI 结合所选模块中的卡片和个人笔记解释问题，引用可以回到原文。这样，学习者能把新解释和自己原来的思路放在一起比较。
+
+同一份资料也可以换一种方式来学。桌前研读时，能从[范文思维导图定位原文](https://fictivemotion.github.io/ShanganCard-Showcase/?film=0&t=55.4)。通勤时，可以把选定章节的笔记[编成双人讲解播客](https://fictivemotion.github.io/ShanganCard-Showcase/?film=0&t=61)。
+
+<p align="center"><a href="https://fictivemotion.github.io/ShanganCard-Showcase/?film=5"><img src="images/ask.jpg" alt="AI 解惑入口，提供不同的提问方式" width="30%"></a>　<a href="https://fictivemotion.github.io/ShanganCard-Showcase/?film=5&amp;t=4.4"><img src="images/scope.jpg" alt="学习者自己选择与当前问题相关的知识模块" width="30%"></a></p>
+
+## 给主动回忆留出空间
+
+AI 适合在学习者需要时提供解释。到了复习环节，我希望界面能留给人独立思考的时间。闪卡先遮住关键步骤，等学习者回忆或演算后再翻面核对。FSRS 根据记忆反馈安排下次复习，练习中的正确率与用时则帮助人调整下一阶段的学习重点。
+
+我在各个模块中沿用了柔和的渐变、半透明工具栏和清晰的纸面层次。梳理知识时，画布铺开全局。专注作答时，操作退到边缘，给手写和批注留出空间。回忆时，眼前只保留当前的问题。
 
 [![画布切换、手写演算、卡片复习的真实操作预览](images/interactions.gif)](https://fictivemotion.github.io/ShanganCard-Showcase/?film=1)
 
@@ -23,17 +43,11 @@
 | [AI 解惑](https://fictivemotion.github.io/ShanganCard-Showcase/?film=5) | 选择自己的知识模块，围绕错题和卡片提出具体问题 | 38 秒 |
 | [手机竖屏速览](https://fictivemotion.github.io/ShanganCard-Showcase/?film=6) | 用一条学习路径串起行测、申论、专注与多端使用 | 34 秒 |
 
-申论研读室支持[从范文思维导图定位原文](https://fictivemotion.github.io/ShanganCard-Showcase/?film=0&t=55.4)。通勤时还可以[把笔记编成语音播客](https://fictivemotion.github.io/ShanganCard-Showcase/?film=0&t=61)，按章节选材并指定讲解风格。
-
 ## 工程实践
 
-客户端由 **React、TypeScript、Vite** 构建，通过 Capacitor 接入 Android 原生能力。Dexie 管理浏览器端 IndexedDB，Node.js 和 SQLite 提供服务端持久化，复习调度采用 FSRS。
+我用 React 和 TypeScript 组织跨端界面，通过 Capacitor 交付 Android 应用。个人卡片与学习进度需要在桌前和移动场景之间延续，因此将本地存储、跨端同步和连续作答的即时反馈纳入核心体验设计。
 
-- **同步与冲突处理**　保存回执到达时区分连续编辑和跨设备写入，保留未提交的本地草稿。
-- **慢网络下的答题反馈**　已有答案的题目在本地立即判分。后台按题保存，本轮结束前统一核对写入结果。
-- **播客生成**　按卡片标识合并交叉选材，长材料分集，双人讲稿按说话人切分音频。
-
-[查看三个问题的实现取舍与测试方法 →](docs/engineering.md)
+[查看画布同步、答题反馈与播客生成的设计取舍 →](docs/engineering.md)　·　[浏览三款产品作品集 →](https://fictivemotion.github.io/AI-Product-Portfolio/#shangan)
 
 ## 获取与体验
 
